@@ -1,0 +1,27 @@
+
+COLLEGE STUDENT DETAILS
+
+1. Student ID: 101
+   Name: Arun Kumar
+   Department: Computer Science
+   Email: arun101@gmail.com
+
+2. Student ID: 102
+   Name: Priya Sharma
+   Department: Information Technology
+   Email: priya102@gmail.com
+
+3. Student ID: 103
+   Name: Rahul Kumar
+   Department: Computer Applications
+   Email: rahul103@gmail.com
+
+4. Student ID: 104
+   Name: Divya Raj
+   Department: Electronics
+   Email: divya104@gmail.com
+
+5. Student ID: 105
+   Name: Karthik S
+   Department: Computer Science
+   Email: karthik105@gmail.com
